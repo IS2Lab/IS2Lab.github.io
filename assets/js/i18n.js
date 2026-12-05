@@ -58,13 +58,13 @@ window.IS2_I18N = {
     "foot.addr": "Yuquan Campus, Zhejiang University, 310027 Hangzhou, China",
     "foot.rights": "IS² Lab, Zhejiang University.",
     "noscript": "This site uses JavaScript to load content and switch languages. Please enable JavaScript.",
-    "brand.sub": "Intelligent System Security Lab",
+    "brand.sub": "Intelligent System Formal Security Lab",
     "nav.team": "People",
-    "home.intro": "<p>The <strong>Intelligent System Security (IS²) Lab</strong> is a research group in the College of Control Science and Engineering at <a href=\"https://www.zju.edu.cn/\" target=\"_blank\" rel=\"noopener\">Zhejiang University</a>, led by <a href=\"team.html\">Prof. Jingyi Wang</a>.</p><p>We work on <strong>formal reasoning of system safety and security</strong>: using formal methods to prove, not just test, that critical systems behave safely and securely. We focus on three kinds of system: <a href=\"pillar.html?id=kernel\">operating-system kernels</a>, <a href=\"pillar.html?id=control\">industrial control software</a>, and <a href=\"pillar.html?id=ai\">AI systems</a> from neural networks to LLMs and agents.</p><p>We work closely with Huawei, Alibaba and Ant Group, and collaborate with ETH Zürich, UC Berkeley, UIUC, NUS and others. We are <a href=\"vacancies.html\"><strong>hiring</strong></a> postdocs, PhD and master students, research assistants and interns.</p>",
+    "home.intro": "<p>The <strong>Intelligent System Formal Security (IS²) Lab</strong> is a research group in the College of Control Science and Engineering at <a href=\"https://www.zju.edu.cn/\" target=\"_blank\" rel=\"noopener\">Zhejiang University</a>, led by <a href=\"team.html\">Prof. Jingyi Wang</a>.</p><p>We work on <strong>formal methods</strong>, and on using them to prove, not just test, that critical systems are safe and secure. Our research has two strands: <a href=\"pillar.html?id=ai\">formal methods for AI</a>, from neural networks to LLMs and agents, and <a href=\"pillar.html?id=critical\">formal methods for safety-critical software</a> such as OS kernels and industrial control software.</p><p>We work closely with Huawei, Alibaba and Ant Group, and collaborate with ETH Zürich, UC Berkeley, UIUC, NUS and others. We are <a href=\"vacancies.html\"><strong>hiring</strong></a> postdocs, PhD and master students, research assistants and interns.</p>",
     "home.research": "Research",
     "home.news": "News",
     "home.morenews": "Older news →",
-    "research.sub": "Our research is formal reasoning of system safety and security. We apply it to three kinds of system that today's intelligent systems are built from: operating-system kernels, industrial control software and AI systems. Our work is supported by NSFC, MOST, ZJKJT, SKLICT, CCF and industrial partners including Huawei, Alibaba Group and Ant Group.",
+    "research.sub": "Our research is on formal methods and their application to AI and to safety-critical software (OS kernels and industrial control software). Our work is supported by NSFC, the Ministry of Science and Technology, the Department of Science and Technology of Zhejiang Province, the State Key Laboratory of Industrial Control Technology (SKLICT), the China Computer Federation (CCF) and industrial partners including Huawei, Alibaba Group and Ant Group.",
     "research.readmore": "Read more →",
     "pillar.back": "← Research",
     "pillar.venues": "Selected venues",
@@ -80,9 +80,7 @@ window.IS2_I18N = {
     "pub.empty": "No publications match this filter.",
     "home.impact": "Problems we work on",
     "home.impact.sub": "Some of the real-world problems behind our research, and what our work has changed.",
-    "impact.label": "Our representative work:",
-    "research.method.h": "Our methodology: formal reasoning",
-    "research.method.p": "<p>In all three areas we start from formal methods: formal semantics and specification, refinement and program logics such as rely-guarantee reasoning, model checking (including probabilistic and statistical model checking) and verification. Where proof alone does not scale, we combine it with systematic testing and runtime monitoring, and increasingly use LLMs to automate formal modelling and verification.</p><p>Some of our work advances these methods directly, for example sound and efficient statistical model checking (ASE 2026), hybrid refinement logic (JoS 2026), importance sampling of interval Markov chains (DSN 2018) and learning probabilistic models for model checking (FASE 2017).</p>"
+    "impact.label": "Our representative work:"
   },
   "zh": {
     "nav.research": "研究",
@@ -123,7 +121,7 @@ window.IS2_I18N = {
     "team.phd": "博士研究生",
     "team.master": "硕士研究生",
     "team.ra": "科研助理",
-    "team.alumni": "毕业生",
+    "team.alumni": "往届成员",
     "alumni.who": "姓名",
     "alumni.role": "在组期间",
     "alumni.where": "现去向",
@@ -140,13 +138,13 @@ window.IS2_I18N = {
     "foot.addr": "中国杭州 浙江大学玉泉校区，邮编 310027",
     "foot.rights": "浙江大学 IS² 实验室。",
     "noscript": "本网站通过 JavaScript 加载内容并切换语言，请启用 JavaScript。",
-    "brand.sub": "智能系统综合安全实验室",
+    "brand.sub": "智能系统形式化安全实验室",
     "nav.team": "成员",
-    "home.intro": "<p><strong>智能系统综合安全实验室（IS² Lab）</strong>隶属于<a href=\"https://www.zju.edu.cn/\" target=\"_blank\" rel=\"noopener\">浙江大学</a>控制科学与工程学院，由<a href=\"team.html\">王竟亦研究员</a>领导。</p><p>我们的研究方向是<strong>系统安全的形式化推理</strong>：运用形式化方法证明（而不仅是测试）关键系统的安全性与可靠性。我们聚焦三类系统：<a href=\"pillar.html?id=kernel\">操作系统内核</a>、<a href=\"pillar.html?id=control\">工业控制软件</a>，以及从神经网络到大模型与智能体的 <a href=\"pillar.html?id=ai\">AI 系统</a>。</p><p>我们与华为、阿里巴巴、蚂蚁集团紧密合作，并与苏黎世联邦理工、加州大学伯克利分校、伊利诺伊大学香槟分校、新加坡国立大学等高校开展合作。我们正在<a href=\"vacancies.html\"><strong>招聘</strong></a>博士后、博士与硕士研究生、科研助理及实习生。</p>",
+    "home.intro": "<p><strong>智能系统形式化安全实验室（IS² Lab）</strong>隶属于<a href=\"https://www.zju.edu.cn/\" target=\"_blank\" rel=\"noopener\">浙江大学</a>控制科学与工程学院，由<a href=\"team.html\">王竟亦研究员</a>领导。</p><p>我们研究<strong>形式化方法</strong>，并运用它证明（而不仅是测试）关键系统的安全性与可靠性。我们的研究包括两个方向：从神经网络到大模型与智能体的<a href=\"pillar.html?id=ai\">面向人工智能的形式化方法</a>，以及面向操作系统内核、工业控制软件等<a href=\"pillar.html?id=critical\">安全攸关软件的形式化方法</a>。</p><p>我们与华为、阿里巴巴、蚂蚁集团紧密合作，并与苏黎世联邦理工、加州大学伯克利分校、伊利诺伊大学香槟分校、新加坡国立大学等高校开展合作。我们正在<a href=\"vacancies.html\"><strong>招聘</strong></a>博士后、博士与硕士研究生、科研助理及实习生。</p>",
     "home.research": "研究方向",
     "home.news": "新闻",
     "home.morenews": "更多新闻 →",
-    "research.sub": "我们的研究方向是系统安全的形式化推理，并将其应用于构成当今智能系统的三类系统：操作系统内核、工业控制软件与 AI 系统。研究工作得到国家自然科学基金委、国家科技部、浙江省科技厅、工业控制技术全国重点实验室、中国计算机学会以及华为、阿里巴巴、蚂蚁集团等产业伙伴的支持。",
+    "research.sub": "我们的研究围绕形式化方法及其在人工智能和安全攸关软件（操作系统内核与工业控制软件）中的应用展开。研究工作得到国家自然科学基金委、科学技术部、浙江省科学技术厅、工业控制技术全国重点实验室、中国计算机学会以及华为、阿里巴巴、蚂蚁集团等产业伙伴的支持。",
     "research.readmore": "了解更多 →",
     "pillar.back": "← 研究",
     "pillar.venues": "代表性发表",
@@ -162,8 +160,6 @@ window.IS2_I18N = {
     "pub.empty": "没有符合筛选条件的论文。",
     "home.impact": "我们关注的问题",
     "home.impact.sub": "我们研究背后的一些现实问题，以及我们的工作带来的改变。",
-    "impact.label": "我们的代表性工作：",
-    "research.method.h": "方法论：形式化推理",
-    "research.method.p": "<p>在三个方向上，我们都以形式化方法为出发点：形式语义与规约、精化与 rely-guarantee 等程序逻辑、模型检测（包括概率与统计模型检测）以及形式化验证。在单靠证明难以扩展之处，我们将其与系统化测试和运行时监控相结合，并越来越多地借助大语言模型自动完成形式化建模与验证。</p><p>我们也有工作直接推进这些方法本身，例如可靠高效的统计模型检测（ASE 2026）、混成精化逻辑（JoS 2026）、区间马尔可夫链的重要性采样（DSN 2018），以及面向模型检测的概率模型学习（FASE 2017）。</p>"
+    "impact.label": "我们的代表性工作："
   }
 };

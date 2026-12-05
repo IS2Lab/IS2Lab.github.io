@@ -1,5 +1,6 @@
 <!-- SPONSORS shown on the Research page.
-     Put logo files in images/sponsors/ . Leave url blank for no link. -->
+     Put logo files in images/sponsors/ . Leave url blank for no link.
+     Logos look best trimmed of white margins, on a transparent background, about 160 px tall. -->
 
 ---
 sponsors:
@@ -7,12 +8,12 @@ sponsors:
   zh: 国家自然科学基金
   logo: images/sponsors/nsfc.png
   url: https://www.nsfc.gov.cn/
-- en: MOST
-  zh: 科技部
+- en: Ministry of Science and Technology
+  zh: 科学技术部
   logo: images/sponsors/most.png
-  url: https://www.most.gov.cn/index.html
-- en: ZJKJT
-  zh: 浙江省科技厅
+  url: https://www.most.gov.cn/
+- en: Department of Science and Technology of Zhejiang Province
+  zh: 浙江省科学技术厅
   logo: images/sponsors/zjkjt.png
   url: http://kjt.zj.gov.cn/
 - en: SKLICT
@@ -33,6 +34,6 @@ sponsors:
   url: https://www.alibabagroup.com/
 - en: Ant Group
   zh: 蚂蚁集团
-  logo: images/sponsors/ant.jpg
+  logo: images/sponsors/ant.png
   url: https://www.antgroup.com/
 ---

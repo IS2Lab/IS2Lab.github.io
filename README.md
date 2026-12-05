@@ -1,6 +1,6 @@
 # IS² Lab Website
 
-A modern, bilingual (English / 中文) website for the **Intelligent System Security (IS²) Lab**,
+A modern, bilingual (English / 中文) website for the **Intelligent System Formal Security (IS²) Lab**,
 College of Control Science and Engineering, Zhejiang University.
 
 **You update the site by editing markdown files in `content/`.**
@@ -19,7 +19,7 @@ Push the change, and GitHub rebuilds and republishes the site automatically.
 |---|---|
 | News and announcements | `content/news.md` |
 | Members, alumni | `content/team.md` |
-| Research areas (OS kernels, industrial control software, AI systems; each gets its own page), highlight papers, topics | `content/research.md` |
+| Research areas (Formal Methods for AI, Formal Methods for Safety-Critical Software; each gets its own page), highlight papers, topics | `content/research.md` |
 | Publications list | `content/publications.bib` |
 | "Problems we work on" picture cards, grouped by research area | `content/impact.md` (pictures in `images/impact/`) |
 | Funders and industry partners | `content/sponsors.md` |
@@ -40,7 +40,7 @@ paste them in. The site groups them by year automatically. Add any of these opti
   booktitle = {NDSS},
   year   = {2026},
   venue  = {NDSS 2026},          % short label shown on the site
-  pillar = {ai},                 % kernel, control and/or ai (comma-separated)
+  pillar = {ai},                 % critical and/or ai (comma-separated)
   url    = {https://arxiv.org/abs/2510.09647},
   code   = {https://github.com/...},
   award  = {Best Paper Award},   % shows an award badge; the "Awards" filter uses it

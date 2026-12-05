@@ -3,11 +3,23 @@
 ---
 news:
 - date:
+    en: Dec 2026
+    zh: 2026 年 12 月
+  text:
+    en: 'Prof. Marsha Chechik (University of Toronto) visited our group and gave a distinguished talk: "Safe to Whom? A Software Engineering View on Software Safety".'
+    zh: 多伦多大学 Marsha Chechik 教授访问我们课题组，并作题为“Safe to Whom? A Software Engineering View on Software Safety”的特邀报告。
+- date:
+    en: Dec 2026
+    zh: 2026 年 12 月
+  text:
+    en: Prof. Wang will serve as PC of ISSTA 2027 and ASE 2027 — consider submitting your work!
+    zh: 王老师将担任 ISSTA 2027 和 ASE 2027 程序委员会委员，欢迎投稿！
+- date:
     en: Mar 2026
     zh: 2026 年 3 月
   text:
-    en: Prof. Wang will serve as PC of ICSE 2027, FSE 2027 and USENIX Security 2027, consider submitting your work!
-    zh: 王老师将担任 ICSE 2027，FSE 2027 和 USENIX Security 2027 程序委员会委员，欢迎投稿！
+    en: Prof. Wang will serve as PC of ICSE 2027, FSE 2027 and USENIX Security 2027 — consider submitting your work!
+    zh: 王老师将担任 ICSE 2027、FSE 2027 和 USENIX Security 2027 程序委员会委员，欢迎投稿！
 - date:
     en: Feb 2026
     zh: 2026 年 2 月
@@ -60,8 +72,8 @@ news:
     en: Sep 2025
     zh: 2025 年 9 月
   text:
-    en: Prof. Wang will serve as PC of CCS 2026 and Track Co-chair of SAC/SVT 2026.
-    zh: 王老师将担任 CCS 2026 程序委员会委员及 SAC/SVT 2026 分会共同主席。
+    en: Prof. Wang will serve as PC of CCS 2026 and Track Co-chair of SAC-SVT 2026.
+    zh: 王老师将担任 CCS 2026 程序委员会委员及 SAC-SVT 2026 分会共同主席。
 - date:
     en: Aug 2025
     zh: 2025 年 8 月

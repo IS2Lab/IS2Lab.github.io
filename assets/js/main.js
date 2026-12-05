@@ -167,7 +167,7 @@
       (L(c.impact) ? '<p class="card-impact"><strong>' + esc(t("impact.label")) + "</strong> " + esc(L(c.impact)) + "</p>" : "") +
       "</div></article>";
   }
-  /* problem cards, grouped under the software layer they belong to */
+  /* problem cards, grouped under the research area they belong to */
   function renderImpact() {
     var cards = DATA.impact || [];
     var groups = (DATA.tracks || []).map(function (tr) {

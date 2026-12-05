@@ -209,12 +209,16 @@ h2 { font-size: 24px; font-weight: 700; }
 .more { display: inline-block; margin-top: 14px; }
 
 /* ---------- sponsors ---------- */
-.sponsors { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 34px; }
-.sponsor { display: flex; align-items: center; height: 44px; color: var(--ink-soft); font-weight: 600; font-size: 15px; }
-.sponsor img { height: 40px; width: auto; max-width: 150px; object-fit: contain; }
+.sponsors { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 44px; }
+.sponsor { display: flex; align-items: center; height: 52px; color: var(--ink-soft); font-weight: 600; font-size: 15px; }
+/* logos are pre-trimmed to one height with equal visual weight; show them muted, in colour on hover */
+.sponsor img { height: 50px; width: auto; max-width: none; filter: grayscale(1); opacity: .78; transition: filter .2s, opacity .2s; }
+.sponsor:hover img, .sponsor:focus-visible img { filter: none; opacity: 1; }
+@media (max-width: 640px) { .sponsors { gap: 16px 28px; } .sponsor img { height: 40px; } }
 .sponsor .sponsor-name { display: none; }
 .sponsor.no-logo .sponsor-name { display: inline; }
-[data-theme="dark"] .sponsor img { background: #fff; padding: 4px 6px; }
+[data-theme="dark"] .sponsor img, [data-theme="dark"] .sponsor:hover img { filter: grayscale(1) invert(1); opacity: .8; }
+[data-theme="dark"] .sponsor:hover img { opacity: 1; }
 
 /* ---------- research overview ---------- */
 .areas { display: flex; flex-direction: column; gap: 44px; }

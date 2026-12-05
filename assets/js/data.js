@@ -93,7 +93,7 @@ window.IS2_DATA = {
         "zh": [
           "学士，吉林大学",
           "蚂蚁集团实习；南洋理工大学访问博士生（Yang Liu 教授）",
-          "CSUR 26 第一作者，TSE 25 第一作者，IST 25 第一作者，ISSTA 25，TSE 25"
+          "CSUR 26 第一作者、TSE 25 第一作者、IST 25 第一作者、ISSTA 25、TSE 25"
         ]
       }
     },
@@ -107,11 +107,11 @@ window.IS2_DATA = {
       "edu": {
         "en": [
           "B.E., Tongji University",
-          "Neural Networks 1st author, ESWA 1st author, CAC 25 1st author"
+          "TOSEM 26 1st author, Neural Networks 26 1st author, ESWA 26 1st author, CAC 25 1st author"
         ],
         "zh": [
           "学士，同济大学",
-          "Neural Networks 第一作者，ESWA 第一作者，CAC 25 第一作者"
+          "TOSEM 26 第一作者、Neural Networks 26 第一作者、ESWA 26 第一作者、CAC 25 第一作者"
         ]
       }
     },
@@ -143,11 +143,13 @@ window.IS2_DATA = {
       "edu": {
         "en": [
           "B.E., Shandong University",
-          "M.Sc., Shandong University"
+          "M.Sc., Shandong University",
+          "TIFS 26 1st author, ESWA 26 1st author"
         ],
         "zh": [
           "学士，山东大学",
-          "硕士，山东大学"
+          "硕士，山东大学",
+          "TIFS 26 第一作者、ESWA 26 第一作者"
         ]
       }
     },
@@ -165,7 +167,7 @@ window.IS2_DATA = {
         ],
         "zh": [
           "学士，浙江大学",
-          "CVPR 26 第一作者，ACL 26 第一作者"
+          "CVPR 26 第一作者、ACL 26 第一作者"
         ]
       }
     },
@@ -203,7 +205,7 @@ window.IS2_DATA = {
         ],
         "zh": [
           "学士，浙江大学",
-          "ASE 25 第二作者，CAC 25 第一作者"
+          "ASE 25 第二作者、CAC 25 第一作者"
         ]
       }
     },
@@ -248,28 +250,10 @@ window.IS2_DATA = {
       },
       "edu": {
         "en": [
-          "B.E., Hangdian University"
+          "B.E., Hangzhou Dianzi University"
         ],
         "zh": [
           "学士，杭州电子科技大学"
-        ]
-      }
-    },
-    {
-      "photo": "images/people/majianan.jpg",
-      "name": "Jianan Ma",
-      "role": {
-        "en": "Exchange PhD (Hangzhou Dianzi Univ.) · 2023 fall",
-        "zh": "联合培养博士生（杭州电子科技大学）· 2023 秋季"
-      },
-      "edu": {
-        "en": [
-          "B.E., Hangzhou Dianzi University",
-          "ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author"
-        ],
-        "zh": [
-          "学士，杭州电子科技大学",
-          "ICSE 24 第一作者，CCS 25 第一作者，ICSE 25 第二作者"
         ]
       }
     }
@@ -332,7 +316,7 @@ window.IS2_DATA = {
       },
       "edu": {
         "en": [
-          "B.E., Hangdian University"
+          "B.E., Hangzhou Dianzi University"
         ],
         "zh": [
           "学士，杭州电子科技大学"
@@ -378,10 +362,21 @@ window.IS2_DATA = {
   ],
   "alumni": [
     {
+      "who": "Jianan Ma",
+      "role": {
+        "en": "Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author",
+        "zh": "联合培养博士（杭州电子科技大学）2023-2026 · ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者"
+      },
+      "where": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
       "who": "Xiangxiang Chen",
       "role": {
-        "en": "PhD 2021-2026 · TOSEM 24, NDSS 26, WWW 26, etc",
-        "zh": "博士 2021-2026 · TOSEM 24, NDSS 26, WWW 26等"
+        "en": "PhD 2021-2026 · TOSEM 24, NDSS 26, WWW 26, etc.",
+        "zh": "博士 2021-2026 · TOSEM 24、NDSS 26、WWW 26 等"
       },
       "where": {
         "en": "Ant Group Special Talent Program",
@@ -523,8 +518,8 @@ window.IS2_DATA = {
     {
       "who": "Tinglan Peng",
       "role": {
-        "en": "FYP student 2021 · IEEE S&P 2022 (3rd author)",
-        "zh": "毕业设计 2021 · IEEE S&P 2022 第三作者"
+        "en": "FYP student 2021 · S&P 22 3rd author",
+        "zh": "毕业设计 2021 · S&P 22 第三作者"
       },
       "where": {
         "en": "Industry",
@@ -546,12 +541,32 @@ window.IS2_DATA = {
   "news": [
     {
       "d": {
+        "en": "Dec 2026",
+        "zh": "2026 年 12 月"
+      },
+      "t": {
+        "en": "Prof. Marsha Chechik (University of Toronto) visited our group and gave a distinguished talk: \"Safe to Whom? A Software Engineering View on Software Safety\".",
+        "zh": "多伦多大学 Marsha Chechik 教授访问我们课题组，并作题为“Safe to Whom? A Software Engineering View on Software Safety”的特邀报告。"
+      }
+    },
+    {
+      "d": {
+        "en": "Dec 2026",
+        "zh": "2026 年 12 月"
+      },
+      "t": {
+        "en": "Prof. Wang will serve as PC of ISSTA 2027 and ASE 2027 — consider submitting your work!",
+        "zh": "王老师将担任 ISSTA 2027 和 ASE 2027 程序委员会委员，欢迎投稿！"
+      }
+    },
+    {
+      "d": {
         "en": "Mar 2026",
         "zh": "2026 年 3 月"
       },
       "t": {
-        "en": "Prof. Wang will serve as PC of ICSE 2027, FSE 2027 and USENIX Security 2027, consider submitting your work!",
-        "zh": "王老师将担任 ICSE 2027，FSE 2027 和 USENIX Security 2027 程序委员会委员，欢迎投稿！"
+        "en": "Prof. Wang will serve as PC of ICSE 2027, FSE 2027 and USENIX Security 2027 — consider submitting your work!",
+        "zh": "王老师将担任 ICSE 2027、FSE 2027 和 USENIX Security 2027 程序委员会委员，欢迎投稿！"
       }
     },
     {
@@ -640,8 +655,8 @@ window.IS2_DATA = {
         "zh": "2025 年 9 月"
       },
       "t": {
-        "en": "Prof. Wang will serve as PC of CCS 2026 and Track Co-chair of SAC/SVT 2026.",
-        "zh": "王老师将担任 CCS 2026 程序委员会委员及 SAC/SVT 2026 分会共同主席。"
+        "en": "Prof. Wang will serve as PC of CCS 2026 and Track Co-chair of SAC-SVT 2026.",
+        "zh": "王老师将担任 CCS 2026 程序委员会委员及 SAC-SVT 2026 分会共同主席。"
       }
     },
     {
@@ -933,14 +948,14 @@ window.IS2_DATA = {
       "url": "https://www.nsfc.gov.cn/"
     },
     {
-      "en": "MOST",
-      "zh": "科技部",
+      "en": "Ministry of Science and Technology",
+      "zh": "科学技术部",
       "logo": "images/sponsors/most.png",
-      "url": "https://www.most.gov.cn/index.html"
+      "url": "https://www.most.gov.cn/"
     },
     {
-      "en": "ZJKJT",
-      "zh": "浙江省科技厅",
+      "en": "Department of Science and Technology of Zhejiang Province",
+      "zh": "浙江省科学技术厅",
       "logo": "images/sponsors/zjkjt.png",
       "url": "http://kjt.zj.gov.cn/"
     },
@@ -971,202 +986,26 @@ window.IS2_DATA = {
     {
       "en": "Ant Group",
       "zh": "蚂蚁集团",
-      "logo": "images/sponsors/ant.jpg",
+      "logo": "images/sponsors/ant.png",
       "url": "https://www.antgroup.com/"
     }
   ],
   "tracks": [
     {
-      "id": "kernel",
-      "image": "",
-      "cls": "track-1",
-      "tag": {
-        "en": "OS kernels",
-        "zh": "操作系统内核"
-      },
-      "title": {
-        "en": "OS Kernels",
-        "zh": "操作系统内核"
-      },
-      "lede": {
-        "en": "Verifying that security properties of operating-system kernels hold all the way down to their concurrent implementation.",
-        "zh": "验证操作系统内核的安全性质能够一直保持到其并发实现。"
-      },
-      "body": {
-        "en": "The OS kernel is the trusted foundation that isolates applications and enforces security policies; if it fails, nothing running above it can be trusted. Kernels are concurrent, and a security property proved for an abstract design can silently break as the design is refined into an implementation. We develop security-preserving refinement, which guarantees that security properties of concurrent systems are preserved from an abstract specification down to the implementation. We also apply rely-guarantee reasoning to verify the concurrent components of real-time OS kernels, and complement proof with fuzzing that exposes asynchronous concurrency bugs in the Linux kernel.",
-        "zh": "操作系统内核是隔离应用、执行安全策略的可信基础；一旦内核失守，其上运行的一切都无从可信。内核是并发的，在抽象设计上证明的安全性质可能在逐步精化为实现的过程中悄然失效。我们发展保安全精化理论，保证并发系统的安全性质从抽象规约一直保持到实现。我们还运用 rely-guarantee 推理验证实时操作系统内核的并发组件，并以模糊测试作为证明的补充，发现 Linux 内核中的异步并发缺陷。"
-      },
-      "venues": [
-        "CCS 25",
-        "TIFS 26",
-        "FMICS 23"
-      ],
-      "topics": {
-        "en": [
-          "Security properties of kernels",
-          "Security-preserving refinement",
-          "Concurrent systems",
-          "Rely-guarantee reasoning for RTOS kernels",
-          "Information-flow security",
-          "Linux kernel concurrency bugs"
-        ],
-        "zh": [
-          "内核安全性质",
-          "保安全精化",
-          "并发系统",
-          "面向实时内核的 rely-guarantee 推理",
-          "信息流安全",
-          "Linux 内核并发缺陷"
-        ]
-      },
-      "highlights": [
-        {
-          "v": "CCS 2025",
-          "title": "Generalized Security-Preserving Refinement for Concurrent Systems",
-          "intro": {
-            "en": "Extends refinement-based reasoning so that security properties are provably preserved as concurrent systems are refined down toward their implementations.",
-            "zh": "推广基于精化的推理方法，使并发系统在向具体实现精化的过程中可证明地保持安全性质。"
-          },
-          "link": "https://dl.acm.org/doi/10.1145/3719027.3765138"
-        },
-        {
-          "v": "FMICS 2023",
-          "title": "Applying Rely-Guarantee Reasoning on Concurrent Memory Management and Mailbox in μC/OS-II: A Case Study",
-          "intro": {
-            "en": "Applies rely-guarantee reasoning to verify concurrent components of the μC/OS-II real-time kernel, a step towards verifying real-time OS kernels compositionally.",
-            "zh": "运用 rely-guarantee 推理验证 μC/OS-II 实时内核中的并发组件，为组合式验证实时操作系统内核迈出一步。"
-          },
-          "link": "https://doi.org/10.1007/978-3-031-43681-9_13"
-        },
-        {
-          "v": "IEEE TIFS 2026",
-          "title": "ASFuzz: Detecting Linux Kernel Asynchronous Concurrency Bugs via Asynchronous Shadow Fuzzing",
-          "intro": {
-            "en": "A fuzzing approach that exposes asynchronous concurrency bugs in the Linux kernel, which arise when asynchronous kernel execution interleaves with ordinary code paths.",
-            "zh": "一种模糊测试方法，用于发现 Linux 内核中由异步执行与常规代码路径交错引发的异步并发缺陷。"
-          },
-          "link": "https://doi.org/10.1109/TIFS.2026.3725562"
-        }
-      ]
-    },
-    {
-      "id": "control",
-      "image": "",
-      "cls": "track-2",
-      "tag": {
-        "en": "Industrial control software",
-        "zh": "工业控制软件"
-      },
-      "title": {
-        "en": "Industrial Control Software",
-        "zh": "工业控制软件"
-      },
-      "lede": {
-        "en": "Proving that the software steering physical processes — PLC programs, supervisory controllers and cyber-physical systems — is safe and secure.",
-        "zh": "证明驱动物理过程的软件——PLC 程序、监督控制器与信息物理系统——是安全、可靠的。"
-      },
-      "body": {
-        "en": "Industrial control software connects computation to power grids, factories and water plants, where a bug or an attack has physical consequences, so a control program is only safe with respect to the physical process it controls. We give control languages formal executable semantics, prove PLC programs and physical processes safe together with hybrid refinement logic, generate control code that is verified in a closed loop (including with LLM agents), formally synthesize attacks on supervisory control so they can be defended against, and verify complex cyber-physical systems.",
-        "zh": "工业控制软件将计算与电网、工厂、水处理厂相连，其中的缺陷或攻击会带来真实的物理后果，因此控制程序是否安全取决于它所控制的物理过程。我们为控制语言建立形式化可执行语义，以混成精化逻辑将 PLC 程序与物理过程共同证明安全，生成经闭环验证的控制代码（包括借助大模型智能体），形式化合成针对监督控制的攻击以便防御，并验证复杂信息物理系统。"
-      },
-      "venues": [
-        "TSE 26",
-        "ISSRE 26",
-        "JoS 26",
-        "TSE 23",
-        "FITEE 22",
-        "FM 18",
-        "FM 16"
-      ],
-      "topics": {
-        "en": [
-          "PLC languages & semantics",
-          "Hybrid refinement logic",
-          "PLC program + physical process verification",
-          "Verified control-code generation",
-          "Supervisory control & sensor attacks",
-          "Cyber-physical systems"
-        ],
-        "zh": [
-          "PLC 语言与语义",
-          "混成精化逻辑",
-          "PLC 程序与物理过程联合验证",
-          "可验证的控制代码生成",
-          "监督控制与传感器攻击",
-          "信息物理系统"
-        ]
-      },
-      "highlights": [
-        {
-          "v": "TSE 2023",
-          "title": "K-ST: A Formal Executable Semantics of the Structured Text Language for PLCs",
-          "intro": {
-            "en": "Defined the formal executable semantic for the ST language which is the most powerful language for PLC programming, whose correctness is validated across commercialized compilers and used to uncover multipile bugs in opensource compilers.",
-            "zh": "在K语义框架下定义了工业编程语言ST的形式化语义，在数个商用编译器中验证了其覆盖率和正确性，并发现了开源工业编译器的多个缺陷。"
-          },
-          "link": "https://dl.acm.org/doi/abs/10.1109/TSE.2023.3315292"
-        },
-        {
-          "v": "JoS 2026",
-          "title": "Hybrid Refinement Logic",
-          "intro": {
-            "en": "A refinement logic for hybrid systems that lets a PLC program and the continuous physical process it controls be reasoned about, and proved safe, together.",
-            "zh": "一种面向混成系统的精化逻辑，使 PLC 程序与其所控制的连续物理过程能够被统一推理并共同证明安全。"
-          }
-        },
-        {
-          "v": "TSE 2026",
-          "title": "Agents4PLC: Automating Closed-loop PLC Code Generation and Verification in Industrial Control Systems using LLM-based Agents",
-          "intro": {
-            "en": "LLM-based agents that generate PLC code and close the loop with formal verification, so that generated control code comes with guarantees rather than just plausibility.",
-            "zh": "基于大模型的智能体自动生成 PLC 代码，并以形式化验证构成闭环，使生成的控制代码具备可验证的保证。"
-          }
-        },
-        {
-          "v": "ISSRE 2026",
-          "title": "Synthesis of Sensor Deception Attacks against Security for Timed Supervisory Control Systems",
-          "intro": {
-            "en": "Formally synthesizes the sensor-deception attacks a timed supervisory control system is exposed to, so they can be understood and defended against.",
-            "zh": "对带时间约束的监督控制系统所面临的传感器欺骗攻击进行形式化合成，以便理解并防御此类攻击。"
-          }
-        },
-        {
-          "v": "FITEE 2022",
-          "title": "Automatic Protocol Reverse-engineering for Industrial Control Systems with Dynamic Taint Analysis",
-          "intro": {
-            "en": "Recovers the formats of proprietary industrial control protocols automatically with dynamic taint analysis.",
-            "zh": "利用动态污点分析自动恢复私有工业控制协议的报文格式。"
-          },
-          "award": {
-            "en": "Spotlight Paper",
-            "zh": "Spotlight 论文"
-          }
-        },
-        {
-          "v": "FM 2018",
-          "title": "Towards 'Verifying' a Water Treatment System",
-          "intro": {
-            "en": "A case study in verifying a real water treatment testbed — a step towards verifying complex cyber-physical systems in practice.",
-            "zh": "以真实水处理测试平台为对象的验证案例研究，推动复杂信息物理系统验证走向实践。"
-          }
-        }
-      ]
-    },
-    {
       "id": "ai",
       "image": "",
       "cls": "track-3",
       "tag": {
-        "en": "AI systems",
-        "zh": "AI 系统"
+        "en": "Formal Methods for AI",
+        "zh": "面向人工智能的形式化方法"
       },
       "title": {
-        "en": "AI Systems",
-        "zh": "AI 系统"
+        "en": "Formal Methods for AI",
+        "zh": "面向人工智能的形式化方法"
       },
       "lede": {
-        "en": "Reasoning formally about the safety and security of AI models, LLMs and agents — and repairing them with guarantees.",
-        "zh": "对 AI 模型、大语言模型与智能体的安全性进行形式化推理，并以可证明的保证修复其缺陷。"
+        "en": "Bringing formal guarantees to AI, from neural networks to LLMs and agents, and from systematic testing to provable repair.",
+        "zh": "为人工智能带来形式化保证：从神经网络到大模型与智能体，从系统化测试到可证明修复。"
       },
       "body": {
         "en": "Neural networks, large language models and agents increasingly make the decisions in intelligent systems. We verify their safety properties and repair defects with provable guarantees, test them systematically for robustness, fairness and safety, and study the security threats they face — backdoors hidden by quantization, stolen models and data that should have been forgotten.",
@@ -1274,6 +1113,156 @@ window.IS2_DATA = {
           }
         }
       ]
+    },
+    {
+      "id": "critical",
+      "image": "",
+      "cls": "track-1",
+      "tag": {
+        "en": "Formal Methods for Safety-Critical Software",
+        "zh": "面向安全攸关软件的形式化方法"
+      },
+      "title": {
+        "en": "Formal Methods for Safety-Critical Software",
+        "zh": "面向安全攸关软件的形式化方法"
+      },
+      "lede": {
+        "en": "Developing the theories and techniques to prove that safety-critical software — OS kernels and industrial control software — is safe and secure.",
+        "zh": "发展形式化理论与技术，证明安全攸关软件——操作系统内核与工业控制软件——的安全性与可靠性。"
+      },
+      "body": {
+        "en": "OS kernels and industrial control software sit where a failure becomes a security breach or a physical accident, and their guarantees must hold for the real implementation, not just an idealized model. For kernels, we develop security-preserving refinement, which keeps security properties intact from an abstract specification down to a concurrent implementation, and apply rely-guarantee reasoning to real-time kernels. For industrial control, we give PLC languages formal executable semantics, prove PLC programs and the physical processes they control safe together with hybrid refinement logic, generate control code that is verified in a closed loop (including with LLM agents), and formally synthesize attacks on supervisory control so they can be defended against. Underneath, we advance the methods themselves: refinement theories and program logics for concurrent and hybrid systems, sound and efficient statistical model checking for systems too large or uncertain to check exhaustively, learning and abstraction of probabilistic models, and optimal symbolic execution.",
+        "zh": "操作系统内核与工业控制软件处在故障即会演变为安全事件或物理事故的位置，其安全保证必须对真实实现成立，而不仅对理想化模型成立。在内核方面，我们发展保安全精化理论，使安全性质从抽象规约一直保持到并发实现，并将 rely-guarantee 推理应用于实时内核。在工业控制方面，我们为 PLC 语言建立形式化可执行语义，以混成精化逻辑将 PLC 程序与其控制的物理过程共同证明安全，生成经闭环验证的控制代码（包括借助大模型智能体），并形式化合成针对监督控制的攻击以便防御。在此之下，我们也推进方法本身：面向并发与混成系统的精化理论与程序逻辑、面向规模过大或不确定性过强系统的可靠高效统计模型检测、概率模型的学习与抽象，以及最优符号执行。"
+      },
+      "venues": [
+        "TIFS 26",
+        "TSE 26",
+        "JoS 26",
+        "ASE 26",
+        "ISSRE 26",
+        "CCS 25",
+        "TSE 23",
+        "FMICS 23",
+        "TSE 19",
+        "ICSE 18"
+      ],
+      "topics": {
+        "en": [
+          "OS kernel security",
+          "Security-preserving refinement",
+          "Rely-guarantee reasoning",
+          "PLC semantics",
+          "Hybrid refinement logic",
+          "Verified control-code generation",
+          "Statistical model checking",
+          "Probabilistic model learning",
+          "Symbolic execution"
+        ],
+        "zh": [
+          "操作系统内核安全",
+          "保安全精化",
+          "Rely-guarantee 推理",
+          "PLC 语义",
+          "混成精化逻辑",
+          "可验证的控制代码生成",
+          "统计模型检测",
+          "概率模型学习",
+          "符号执行"
+        ]
+      },
+      "highlights": [
+        {
+          "v": "CCS 2025",
+          "title": "Generalized Security-Preserving Refinement for Concurrent Systems",
+          "intro": {
+            "en": "Extends refinement-based reasoning so that security properties are provably preserved as concurrent systems are refined down toward their implementations.",
+            "zh": "推广基于精化的推理方法，使并发系统在向具体实现精化的过程中可证明地保持安全性质。"
+          },
+          "link": "https://dl.acm.org/doi/10.1145/3719027.3765138"
+        },
+        {
+          "v": "FMICS 2023",
+          "title": "Applying Rely-Guarantee Reasoning on Concurrent Memory Management and Mailbox in μC/OS-II: A Case Study",
+          "intro": {
+            "en": "Applies rely-guarantee reasoning to verify concurrent components of the μC/OS-II real-time kernel, a step towards verifying real-time OS kernels compositionally.",
+            "zh": "运用 rely-guarantee 推理验证 μC/OS-II 实时内核中的并发组件，为组合式验证实时操作系统内核迈出一步。"
+          },
+          "link": "https://doi.org/10.1007/978-3-031-43681-9_13"
+        },
+        {
+          "v": "TIFS 2026",
+          "title": "ASFuzz: Detecting Linux Kernel Asynchronous Concurrency Bugs via Asynchronous Shadow Fuzzing",
+          "intro": {
+            "en": "A fuzzing approach that exposes asynchronous concurrency bugs in the Linux kernel, which arise when asynchronous kernel execution interleaves with ordinary code paths.",
+            "zh": "一种模糊测试方法，用于发现 Linux 内核中由异步执行与常规代码路径交错引发的异步并发缺陷。"
+          },
+          "link": "https://doi.org/10.1109/TIFS.2026.3725562"
+        },
+        {
+          "v": "TSE 2023",
+          "title": "K-ST: A Formal Executable Semantics of the Structured Text Language for PLCs",
+          "intro": {
+            "en": "Defined the formal executable semantic for the ST language which is the most powerful language for PLC programming, whose correctness is validated across commercialized compilers and used to uncover multipile bugs in opensource compilers.",
+            "zh": "在K语义框架下定义了工业编程语言ST的形式化语义，在数个商用编译器中验证了其覆盖率和正确性，并发现了开源工业编译器的多个缺陷。"
+          },
+          "link": "https://dl.acm.org/doi/abs/10.1109/TSE.2023.3315292"
+        },
+        {
+          "v": "JoS 2026",
+          "title": "Hybrid Refinement Logic",
+          "intro": {
+            "en": "A refinement logic for hybrid systems that lets a PLC program and the continuous physical process it controls be reasoned about, and proved safe, together.",
+            "zh": "一种面向混成系统的精化逻辑，使 PLC 程序与其所控制的连续物理过程能够被统一推理并共同证明安全。"
+          }
+        },
+        {
+          "v": "TSE 2026",
+          "title": "Agents4PLC: Automating Closed-loop PLC Code Generation and Verification in Industrial Control Systems using LLM-based Agents",
+          "intro": {
+            "en": "LLM-based agents that generate PLC code and close the loop with formal verification, so that generated control code comes with guarantees rather than just plausibility.",
+            "zh": "基于大模型的智能体自动生成 PLC 代码，并以形式化验证构成闭环，使生成的控制代码具备可验证的保证。"
+          },
+          "link": "https://doi.org/10.1109/TSE.2026.3667895"
+        },
+        {
+          "v": "ISSRE 2026",
+          "title": "Synthesis of Sensor Deception Attacks against Security for Timed Supervisory Control Systems",
+          "intro": {
+            "en": "Formally synthesizes the sensor-deception attacks a timed supervisory control system is exposed to, so they can be understood and defended against.",
+            "zh": "对带时间约束的监督控制系统所面临的传感器欺骗攻击进行形式化合成，以便理解并防御此类攻击。"
+          }
+        },
+        {
+          "v": "ASE 2026",
+          "title": "Sound and Efficient Statistical Model Checking for Probabilities and Bounded Rewards",
+          "intro": {
+            "en": "Statistical model checking that estimates probabilities and bounded rewards with sound error guarantees while keeping the number of samples low.",
+            "zh": "在保证误差界可靠的前提下，以较少样本估计概率与有界奖励的统计模型检测方法。"
+          }
+        },
+        {
+          "v": "TSE 2019",
+          "title": "Automatically 'Verifying' Discrete-Time Complex Systems through Learning, Abstraction and Refinement",
+          "intro": {
+            "en": "Verifies complex discrete-time systems by learning probabilistic models from their behaviour, abstracting them, and refining the abstraction until the property is decided.",
+            "zh": "从系统行为中学习概率模型并加以抽象，再不断精化抽象直至判定性质，从而验证复杂离散时间系统。"
+          },
+          "link": "https://doi.org/10.1109/TSE.2018.2886898"
+        },
+        {
+          "v": "ICSE 2018",
+          "title": "Towards Optimal Concolic Testing",
+          "intro": {
+            "en": "A framework for choosing, at each step, the most cost-effective way to explore a program by combining random testing and symbolic execution.",
+            "zh": "提出在随机测试与符号执行之间按成本收益最优地选择程序探索方式的框架。"
+          },
+          "link": "https://doi.org/10.1145/3180155.3180177",
+          "award": {
+            "en": "ACM SIGSOFT Distinguished Paper",
+            "zh": "ACM SIGSOFT 杰出论文奖"
+          }
+        }
+      ]
     }
   ],
   "pubs": [
@@ -1285,7 +1274,7 @@ window.IS2_DATA = {
       "full": "Journal of Software",
       "year": 2026,
       "pillars": [
-        "control"
+        "critical"
       ]
     },
     {
@@ -1295,7 +1284,9 @@ window.IS2_DATA = {
       "venue": "ASE 2026",
       "full": "ASE",
       "year": 2026,
-      "pillars": []
+      "pillars": [
+        "critical"
+      ]
     },
     {
       "key": "issre2026synthesis",
@@ -1305,7 +1296,7 @@ window.IS2_DATA = {
       "full": "ISSRE",
       "year": 2026,
       "pillars": [
-        "control"
+        "critical"
       ]
     },
     {
@@ -1329,7 +1320,7 @@ window.IS2_DATA = {
       "full": "IEEE Transactions on Software Engineering",
       "year": 2026,
       "pillars": [
-        "control",
+        "critical",
         "ai"
       ],
       "url": "https://doi.org/10.1109/TSE.2026.3667895"
@@ -1396,11 +1387,11 @@ window.IS2_DATA = {
       "key": "tifs2026asfuzz",
       "title": "ASFuzz: Detecting Linux Kernel Asynchronous Concurrency Bugs via Asynchronous Shadow Fuzzing",
       "authors": "Jianzhou Zhao, Yangyang Geng, Jingyi Wang, Yuqi Chen, Haowen Chen, Yunfeng Wang, Qiang Wei",
-      "venue": "IEEE TIFS 2026",
+      "venue": "TIFS 2026",
       "full": "IEEE Transactions on Information Forensics and Security",
       "year": 2026,
       "pillars": [
-        "kernel"
+        "critical"
       ],
       "url": "https://doi.org/10.1109/TIFS.2026.3725562"
     },
@@ -1412,7 +1403,7 @@ window.IS2_DATA = {
       "full": "ACM CCS",
       "year": 2025,
       "pillars": [
-        "kernel"
+        "critical"
       ],
       "url": "https://dl.acm.org/doi/10.1145/3719027.3765138"
     },
@@ -1515,7 +1506,9 @@ window.IS2_DATA = {
       "venue": "TSE 2025",
       "full": "IEEE Transactions on Software Engineering",
       "year": 2025,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "url": "https://doi.org/10.1109/TSE.2025.3564666"
     },
     {
@@ -1525,7 +1518,9 @@ window.IS2_DATA = {
       "venue": "TOSEM 2025",
       "full": "ACM Transactions on Software Engineering and Methodology",
       "year": 2025,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "url": "https://doi.org/10.1145/3735552"
     },
     {
@@ -1642,7 +1637,7 @@ window.IS2_DATA = {
       "year": 2024,
       "pillars": [
         "ai",
-        "control"
+        "critical"
       ],
       "url": "https://doi.org/10.1109/LRA.2023.3327934"
     },
@@ -1664,7 +1659,7 @@ window.IS2_DATA = {
       "full": "IEEE Transactions on Software Engineering",
       "year": 2023,
       "pillars": [
-        "control"
+        "critical"
       ],
       "url": "https://dl.acm.org/doi/abs/10.1109/TSE.2023.3315292"
     },
@@ -1700,7 +1695,7 @@ window.IS2_DATA = {
       "full": "FMICS",
       "year": 2023,
       "pillars": [
-        "kernel"
+        "critical"
       ],
       "url": "https://doi.org/10.1007/978-3-031-43681-9_13"
     },
@@ -1757,7 +1752,7 @@ window.IS2_DATA = {
       "full": "Frontiers of Information Technology & Electronic Engineering",
       "year": 2022,
       "pillars": [
-        "control"
+        "critical"
       ],
       "award": "Spotlight Paper",
       "url": "https://doi.org/10.1631/FITEE.2000709"
@@ -1818,7 +1813,7 @@ window.IS2_DATA = {
       "full": "International Journal of Critical Infrastructure Protection",
       "year": 2021,
       "pillars": [
-        "control"
+        "critical"
       ],
       "url": "https://doi.org/10.1016/j.ijcip.2021.100452"
     },
@@ -1867,7 +1862,7 @@ window.IS2_DATA = {
       "full": "IEEE Transactions on Software Engineering",
       "year": 2019,
       "pillars": [
-        "control"
+        "critical"
       ],
       "url": "https://doi.org/10.1109/TSE.2018.2886898"
     },
@@ -1879,7 +1874,7 @@ window.IS2_DATA = {
       "full": "FM",
       "year": 2018,
       "pillars": [
-        "control"
+        "critical"
       ],
       "url": "https://doi.org/10.1007/978-3-319-95582-7_5"
     },
@@ -1890,7 +1885,9 @@ window.IS2_DATA = {
       "venue": "ICSE 2018",
       "full": "ICSE",
       "year": 2018,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "award": "ACM SIGSOFT Distinguished Paper",
       "url": "https://doi.org/10.1145/3180155.3180177"
     },
@@ -1901,7 +1898,9 @@ window.IS2_DATA = {
       "venue": "DSN 2018",
       "full": "DSN",
       "year": 2018,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "url": "https://doi.org/10.1109/DSN.2018.00040"
     },
     {
@@ -1911,7 +1910,9 @@ window.IS2_DATA = {
       "venue": "FASE 2017",
       "full": "FASE",
       "year": 2017,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "url": "https://doi.org/10.1007/978-3-662-54494-5_1"
     },
     {
@@ -1921,7 +1922,9 @@ window.IS2_DATA = {
       "venue": "ICFEM 2017",
       "full": "ICFEM",
       "year": 2017,
-      "pillars": [],
+      "pillars": [
+        "critical"
+      ],
       "url": "https://doi.org/10.1007/978-3-319-68690-5_23"
     },
     {
@@ -1932,52 +1935,18 @@ window.IS2_DATA = {
       "full": "FM",
       "year": 2016,
       "pillars": [
-        "control"
+        "critical"
       ],
       "url": "https://doi.org/10.1007/978-3-319-48989-6_28"
     }
   ],
   "impact": [
     {
-      "layer": "kernel",
-      "image": "images/impact/os-security.svg",
-      "title": {
-        "en": "Security of OS kernels",
-        "zh": "操作系统内核的安全"
-      },
-      "problem": {
-        "en": "The OS kernel is the trusted foundation that isolates applications and enforces security policies; if it fails, nothing running above it can be trusted. Its concurrent components interleave in more ways than any test can cover, and a security property shown for an abstract design can silently break as the design is refined into an implementation.",
-        "zh": "操作系统内核是隔离应用、执行安全策略的可信基础；一旦内核失守，其上运行的一切都无从可信。其并发组件的交错执行远超任何测试所能覆盖，在抽象设计上成立的安全性质也可能在逐步精化为实现的过程中悄然失效。"
-      },
-      "impact": {
-        "en": "Security-preserving refinement, which guarantees that security properties proved on an abstract model still hold in its concurrent implementation (CCS 2025); rely-guarantee verification of a real-time OS kernel (μC/OS-II, FMICS 2023); and ASFuzz, which exposes asynchronous concurrency bugs in the Linux kernel (IEEE TIFS 2026).",
-        "zh": "保安全精化，保证在抽象模型上证明的安全性质在其并发实现中依然成立（CCS 2025）；实时操作系统内核的 rely-guarantee 验证（μC/OS-II，FMICS 2023）；以及发现 Linux 内核异步并发缺陷的 ASFuzz（IEEE TIFS 2026）。"
-      },
-      "link": "pillar.html?id=kernel"
-    },
-    {
-      "layer": "control",
-      "image": "images/impact/plc-plant.svg",
-      "title": {
-        "en": "Verifying PLC programs together with the physical process",
-        "zh": "PLC 程序与物理过程的联合验证"
-      },
-      "problem": {
-        "en": "A PLC program is only safe with respect to the plant it controls. Code that looks correct in isolation can still overflow a tank or drive a machine past its limits, and finding out on real equipment is costly and dangerous.",
-        "zh": "PLC 程序是否安全，取决于它所控制的物理对象。单独看来正确的代码，仍可能让水箱溢出或让设备越过安全边界，而在真实设备上发现这些问题代价高昂且危险。"
-      },
-      "impact": {
-        "en": "Hybrid refinement logic (JoS 2026), which proves PLC programs and the physical processes they control safe together, built on K-ST, our formal executable semantics of Structured Text (TSE 2023).",
-        "zh": "混成精化逻辑（JoS 2026）将 PLC 程序与其所控制的物理过程共同证明安全，其基础是我们为 ST 语言建立的形式化可执行语义 K-ST（TSE 2023）。"
-      },
-      "link": "pillar.html?id=control"
-    },
-    {
       "layer": "ai",
       "image": "images/impact/ai-spectrum.svg",
       "title": {
-        "en": "Trustworthy AI, from neural networks to LLMs and agents",
-        "zh": "可信 AI：从神经网络到大模型与智能体"
+        "en": "Formal guarantees for AI, from neural networks to LLMs and agents",
+        "zh": "为 AI 提供形式化保证：从神经网络到大模型与智能体"
       },
       "problem": {
         "en": "AI now ranges from neural networks in cars and control loops to LLMs and autonomous agents that act on users' behalf. Each can fail in ways that ordinary testing misses, and finding a defect is not the same as fixing it.",
@@ -1988,6 +1957,23 @@ window.IS2_DATA = {
         "zh": "一条从系统化测试到可证明修复的研究主线：鲁棒性与公平性测试（ICSE 2020 杰出论文、ICSE 2021）与大模型安全评测（S-Eval，ISSTA 2025）负责发现缺陷；以验证为导向的可证明修复则以形式化保证修复缺陷（ICSE 2024、CCS 2025）。"
       },
       "link": "pillar.html?id=ai"
+    },
+    {
+      "layer": "critical",
+      "image": "images/impact/critical-software.svg",
+      "title": {
+        "en": "Formal guarantees for safety-critical software",
+        "zh": "为安全攸关软件提供形式化保证"
+      },
+      "problem": {
+        "en": "The OS kernel is the trusted foundation that isolates applications and enforces security policies; if it fails, nothing running above it can be trusted. Industrial control software is only safe with respect to the physical process it drives. In both, a guarantee shown on an abstract model can break in the concurrent implementation or in contact with the physical world.",
+        "zh": "操作系统内核是隔离应用、执行安全策略的可信基础；一旦内核失守，其上运行的一切都无从可信。工业控制软件是否安全，则取决于它所驱动的物理过程。在这两类软件中，在抽象模型上成立的保证都可能在并发实现中、或在与物理世界交互时失效。"
+      },
+      "impact": {
+        "en": "Security-preserving refinement, which carries security properties from an abstract model to its concurrent implementation (CCS 2025), and rely-guarantee verification of a real-time kernel (FMICS 2023); hybrid refinement logic, which proves PLC programs and the physical processes they control safe together (JoS 2026), built on K-ST, our formal executable semantics of Structured Text (TSE 2023).",
+        "zh": "保安全精化，将安全性质从抽象模型保持到其并发实现（CCS 2025），以及实时内核的 rely-guarantee 验证（FMICS 2023）；混成精化逻辑，将 PLC 程序与其所控制的物理过程共同证明安全（JoS 2026），其基础是我们为 ST 语言建立的形式化可执行语义 K-ST（TSE 2023）。"
+      },
+      "link": "pillar.html?id=critical"
     }
   ]
 };

@@ -68,7 +68,7 @@ phd:
     zh:
     - 学士，吉林大学
     - 蚂蚁集团实习；南洋理工大学访问博士生（Yang Liu 教授）
-    - CSUR 26 第一作者，TSE 25 第一作者，IST 25 第一作者，ISSTA 25，TSE 25
+    - CSUR 26 第一作者、TSE 25 第一作者、IST 25 第一作者、ISSTA 25、TSE 25
 - name: Xuran Li
   role:
     en: PhD Student · 2022 fall
@@ -77,10 +77,10 @@ phd:
   notes:
     en:
     - B.E., Tongji University
-    - Neural Networks 1st author, ESWA 1st author, CAC 25 1st author
+    - TOSEM 26 1st author, Neural Networks 26 1st author, ESWA 26 1st author, CAC 25 1st author
     zh:
     - 学士，同济大学
-    - Neural Networks 第一作者，ESWA 第一作者，CAC 25 第一作者
+    - TOSEM 26 第一作者、Neural Networks 26 第一作者、ESWA 26 第一作者、CAC 25 第一作者
 - name: Zihan Liu
   role:
     en: PhD Student · 2023 fall
@@ -102,9 +102,11 @@ phd:
     en:
     - B.E., Shandong University
     - M.Sc., Shandong University
+    - TIFS 26 1st author, ESWA 26 1st author
     zh:
     - 学士，山东大学
     - 硕士，山东大学
+    - TIFS 26 第一作者、ESWA 26 第一作者
 - name: Xinyuan An
   role:
     en: PhD Student · 2024 fall
@@ -116,7 +118,7 @@ phd:
     - CVPR 26 1st author, ACL 26 1st author
     zh:
     - 学士，浙江大学
-    - CVPR 26 第一作者，ACL 26 第一作者
+    - CVPR 26 第一作者、ACL 26 第一作者
 - name: Yitong Li
   role:
     en: PhD Student · 2024 fall
@@ -142,7 +144,7 @@ phd:
     - ASE 25 2nd author, CAC 25 1st author
     zh:
     - 学士，浙江大学
-    - ASE 25 第二作者，CAC 25 第一作者
+    - ASE 25 第二作者、CAC 25 第一作者
 - name: Yuchuan Fu
   role:
     en: PhD Student · 2025 fall
@@ -170,21 +172,9 @@ phd:
   photo: images/people/chenwei.jpg
   notes:
     en:
-    - B.E., Hangdian University
-    zh:
-    - 学士，杭州电子科技大学
-- name: Jianan Ma
-  role:
-    en: Exchange PhD (Hangzhou Dianzi Univ.) · 2023 fall
-    zh: 联合培养博士生（杭州电子科技大学）· 2023 秋季
-  photo: images/people/majianan.jpg
-  notes:
-    en:
     - B.E., Hangzhou Dianzi University
-    - ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author
     zh:
     - 学士，杭州电子科技大学
-    - ICSE 24 第一作者，CCS 25 第一作者，ICSE 25 第二作者
 master:
 - name: Songye Ma
   role:
@@ -223,7 +213,7 @@ master:
   photo: images/people/sunjianing.jpg
   notes:
     en:
-    - B.E., Hangdian University
+    - B.E., Hangzhou Dianzi University
     zh:
     - 学士，杭州电子科技大学
 
@@ -254,10 +244,14 @@ ra:
     - 硕士，悉尼大学
 
 alumni:
+- name: Jianan Ma
+  role:
+    en: Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author
+    zh: 联合培养博士（杭州电子科技大学）2023-2026 · ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者
 - name: Xiangxiang Chen
   role:
-    en: PhD 2021-2026 · TOSEM 24, NDSS 26, WWW 26, etc
-    zh: 博士 2021-2026 · TOSEM 24, NDSS 26, WWW 26等
+    en: PhD 2021-2026 · TOSEM 24, NDSS 26, WWW 26, etc.
+    zh: 博士 2021-2026 · TOSEM 24、NDSS 26、WWW 26 等
   now:
     en: Ant Group Special Talent Program
     zh: 蚂蚁集团蚂蚁星
@@ -347,8 +341,8 @@ alumni:
     zh: 麦克马斯特大学全奖硕士
 - name: Tinglan Peng
   role:
-    en: FYP student 2021 · IEEE S&P 2022 (3rd author)
-    zh: 毕业设计 2021 · IEEE S&P 2022 第三作者
+    en: FYP student 2021 · S&P 22 3rd author
+    zh: 毕业设计 2021 · S&P 22 第三作者
   now:
     en: Industry
     zh: 企业界
