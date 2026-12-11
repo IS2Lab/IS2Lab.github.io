@@ -29,8 +29,9 @@ ui:
     zh: 加入 IS² 实验室
   vacpage.sub:
     en: We are growing, and always looking for curious, self-motivated people to push the boundary of formal methods
-      toward trustworthy AI and more secure systems — at every level, from interns to postdocs.
-    zh: 我们正在不断壮大，从实习生到博士后，各层次均虚位以待。长期欢迎充满好奇心、自驱力强的伙伴加入，与我们一起拓展形式化方法的边界，迈向可信人工智能与更安全的系统。
+      and build formal trust for the AI era, for AI itself and for the safety-critical software it runs on, at every
+      level, from interns to postdocs.
+    zh: 我们正在不断壮大，从实习生到博士后，各层次均虚位以待。长期欢迎充满好奇心、自驱力强的伙伴加入，与我们一起拓展形式化方法的边界，为人工智能及其所运行的安全攸关软件建立 AI 时代的形式化可信。
   vacpage.openh:
     en: Open positions
     zh: 在招岗位
@@ -51,9 +52,9 @@ ui:
     en: Master's Students
     zh: 硕士研究生
   pos.master.p:
-    en: Students keen to build deep technical skills in testing, verification and AI safety, and to publish at top
-      venues.
-    zh: 希望在测试、验证与人工智能安全方向锤炼深厚技术功底、并在顶级会议发表成果的学生。
+    en: Students keen to build deep technical skills in formal verification, testing and AI safety, and to publish
+      at top venues.
+    zh: 希望在形式化验证、测试与人工智能安全方向锤炼深厚技术功底、并在顶级会议发表成果的学生。
   pos.ra.h:
     en: Research Assistants
     zh: 科研助理
@@ -153,8 +154,8 @@ ui:
     en: View full publication list
     zh: 查看完整论文列表
   foot.tag:
-    en: Establishing formal trust for intelligent systems.
-    zh: 为智能系统建立形式化可信保障。
+    en: Formal trust for the AI era.
+    zh: AI 时代的形式化可信。
   foot.explore:
     en: Explore
     zh: 导航
@@ -183,8 +184,16 @@ ui:
     en: People
     zh: 成员
   home.intro:
-    en: '<p>The <strong>Intelligent System Formal Security (IS²) Lab</strong> is a research group in the College of Control Science and Engineering at <a href="https://www.zju.edu.cn/" target="_blank" rel="noopener">Zhejiang University</a>, led by <a href="team.html">Prof. Jingyi Wang</a>.</p><p>We work on <strong>formal methods</strong>, and on using them to prove, not just test, that critical systems are safe and secure. Our research has two strands: <a href="pillar.html?id=ai">formal methods for AI</a>, from neural networks to LLMs and agents, and <a href="pillar.html?id=critical">formal methods for safety-critical software</a> such as OS kernels and industrial control software.</p><p>We work closely with Huawei, Alibaba and Ant Group, and collaborate with ETH Zürich, UC Berkeley, UIUC, NUS and others. We are <a href="vacancies.html"><strong>hiring</strong></a> postdocs, PhD and master students, research assistants and interns.</p>'
-    zh: <p><strong>智能系统形式化安全实验室（IS² Lab）</strong>隶属于<a href="https://www.zju.edu.cn/" target="_blank" rel="noopener">浙江大学</a>控制科学与工程学院，由<a href="team.html">王竟亦研究员</a>领导。</p><p>我们研究<strong>形式化方法</strong>，并运用它证明（而不仅是测试）关键系统的安全性与可靠性。我们的研究包括两个方向：从神经网络到大模型与智能体的<a href="pillar.html?id=ai">面向人工智能的形式化方法</a>，以及面向操作系统内核、工业控制软件等<a href="pillar.html?id=critical">安全攸关软件的形式化方法</a>。</p><p>我们与华为、阿里巴巴、蚂蚁集团紧密合作，并与苏黎世联邦理工、加州大学伯克利分校、伊利诺伊大学香槟分校、新加坡国立大学等高校开展合作。我们正在<a href="vacancies.html"><strong>招聘</strong></a>博士后、博士与硕士研究生、科研助理及实习生。</p>
+    en: <p>The <strong>Intelligent System Formal Security (IS²) Lab</strong> is a research group in the College of
+      Control Science and Engineering at <a href="https://www.zju.edu.cn/" target="_blank" rel="noopener">Zhejiang
+      University</a>, led by <a href="team.html">Prof. Jingyi Wang</a>.</p><p>We work on <strong>formal methods</strong>,
+      and on using them to prove, not just test, that AI and the safety-critical software it runs on are safe and
+      secure.</p><p>We work closely with Huawei, Alibaba and Ant Group, and collaborate with ETH Zürich, UC Berkeley,
+      UIUC, NUS and others. We are <a href="vacancies.html"><strong>hiring</strong></a> postdocs, PhD and master students,
+      research assistants and interns.</p>
+    zh: <p><strong>智能系统形式化安全实验室（IS² Lab）</strong>隶属于<a href="https://www.zju.edu.cn/" target="_blank" rel="noopener">浙江大学</a>控制科学与工程学院，由<a
+      href="team.html">王竟亦研究员</a>领导。</p><p>我们研究<strong>形式化方法</strong>，并运用它证明（而不仅是测试）人工智能及其所运行的安全攸关软件是安全可靠的。</p><p>我们与华为、阿里巴巴、蚂蚁集团紧密合作，并与苏黎世联邦理工、加州大学伯克利分校、伊利诺伊大学香槟分校、新加坡国立大学等高校开展合作。我们正在<a
+      href="vacancies.html"><strong>招聘</strong></a>博士后、博士与硕士研究生、科研助理及实习生。</p>
   home.research:
     en: Research
     zh: 研究方向
@@ -195,8 +204,12 @@ ui:
     en: Older news →
     zh: 更多新闻 →
   research.sub:
-    en: Our research is on formal methods and their application to AI and to safety-critical software (OS kernels and industrial control software). Our work is supported by NSFC, the Ministry of Science and Technology, the Department of Science and Technology of Zhejiang Province, the State Key Laboratory of Industrial Control Technology (SKLICT), the China Computer Federation (CCF) and industrial partners including Huawei, Alibaba Group and Ant Group.
-    zh: 我们的研究围绕形式化方法及其在人工智能和安全攸关软件（操作系统内核与工业控制软件）中的应用展开。研究工作得到国家自然科学基金委、科学技术部、浙江省科学技术厅、工业控制技术全国重点实验室、中国计算机学会以及华为、阿里巴巴、蚂蚁集团等产业伙伴的支持。
+    en: 'Our research is on formal methods for the AI era, in two strands: formal methods for AI, and formal methods
+      for safety-critical software such as OS kernels and industrial control software. Our work is supported by NSFC,
+      the Ministry of Science and Technology, the Department of Science and Technology of Zhejiang Province, the State
+      Key Laboratory of Industrial Control Technology (SKLICT), the China Computer Federation (CCF) and industrial
+      partners including Huawei, Alibaba Group and Ant Group.'
+    zh: 我们的研究围绕 AI 时代的形式化方法展开，包括两个方向：面向人工智能的形式化方法，以及面向操作系统内核、工业控制软件等安全攸关软件的形式化方法。研究工作得到国家自然科学基金委、科学技术部、浙江省科学技术厅、工业控制技术全国重点实验室、中国计算机学会以及华为、阿里巴巴、蚂蚁集团等产业伙伴的支持。
   research.readmore:
     en: Read more →
     zh: 了解更多 →
@@ -245,4 +258,47 @@ ui:
   impact.label:
     en: 'Our representative work:'
     zh: 我们的代表性工作：
+  research.vision.h:
+    en: 'Our vision: formal trust for the AI era'
+    zh: 研究愿景：AI 时代的形式化可信
+  research.vision.img:
+    en: images/research/vision-en.svg
+    zh: images/research/vision-zh.svg
+  research.vision.alt:
+    en: 'Research vision: formal methods as one basis for the whole stack. Formal methods for AI guard the behaviour
+      of AI models and agents and verify the software they generate; formal methods for safety-critical software build
+      proved foundations such as OS kernels and industrial control software.'
+    zh: 研究愿景：以形式化方法为贯穿整个软件栈的统一基础。面向人工智能的形式化方法守护 AI 模型与智能体的行为、验证它们生成的软件；面向安全攸关软件的形式化方法构建可证明安全的基础软件，如操作系统内核与工业控制软件。
+  research.vision.p:
+    en: '<p>AI models and agents now make decisions, act on our behalf and write software, on top of the operating
+      systems and control software that critical infrastructure depends on. Testing alone cannot make such systems
+      trustworthy. Our vision is to make <strong>formal methods the trust layer of the AI era</strong>, through two
+      strands:</p><ul class="vision-list"><li><a href="pillar.html?id=ai"><strong>Formal methods for AI</strong></a>:
+      guard the behaviour of AI models and agents, by testing and verifying them, repairing their defects with provable
+      guarantees and monitoring them at run time, and verify the software that AI generates before it is deployed.</li><li><a
+      href="pillar.html?id=critical"><strong>Formal methods for safety-critical software</strong></a>: build the foundations
+      that everything runs on, such as OS kernels and industrial control software, so that they are proved safe and
+      secure by construction.</li></ul>'
+    zh: <p>AI 模型与智能体正在做出决策、代替我们行动并编写软件，而它们都运行在关键基础设施所依赖的操作系统与控制软件之上。仅靠测试无法让这样的系统值得信赖。我们的愿景是让<strong>形式化方法成为 AI 时代的可信基石</strong>，具体包括两个方向：</p><ul
+      class="vision-list"><li><a href="pillar.html?id=ai"><strong>面向人工智能的形式化方法</strong></a>：守护 AI 模型与智能体的行为——测试并验证它们、以可证明的保证修复缺陷、在运行时监控它们，并在部署前验证
+      AI 生成的软件。</li><li><a href="pillar.html?id=critical"><strong>面向安全攸关软件的形式化方法</strong></a>：构建一切软件运行所依赖的基础，如操作系统内核与工业控制软件，使其构造即可证明安全可靠。</li></ul>
+  research.areas.h:
+    en: Research areas
+    zh: 研究方向
+  home.vision:
+    en: Our vision
+    zh: 研究愿景
+  home.vision.sub:
+    en: 'Formal methods as the trust layer of the AI era: guard what AI does and verify what it writes, and prove
+      the foundations it runs on.'
+    zh: 让形式化方法成为 AI 时代的可信基石：守护 AI 的行为、验证它写的代码，并证明它所运行的基础软件。
+  home.vision.more:
+    en: More on our research →
+    zh: 了解我们的研究 →
+  home.eyebrow:
+    en: Zhejiang University · College of Control Science and Engineering
+    zh: 浙江大学 · 控制科学与工程学院
+  home.hero:
+    en: Formal trust for the AI era
+    zh: AI 时代的形式化可信
 ---

@@ -11,7 +11,7 @@ faculty:
   role:
     en: Assistant Professor (Tenure Track)
     zh: 百人计划研究员，博士生导师（预聘-长聘教轨）
-  photo: images/people/wangjingyi.jpg
+  photo: images/people/wangjingyi-full.jpg
   email: wangjyee@gmail.com
   homepage: https://wang-jingyi.github.io/
   notes:

@@ -122,6 +122,8 @@
     document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
     document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) { el.innerHTML = t(el.getAttribute("data-i18n-html")); });
+    document.querySelectorAll("[data-i18n-src]").forEach(function (el) { el.setAttribute("src", t(el.getAttribute("data-i18n-src"))); });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) { el.setAttribute("alt", t(el.getAttribute("data-i18n-alt"))); });
   }
 
   /* ---------- news ---------- */
@@ -131,7 +133,7 @@
   }
   function renderNews() {
     var all = DATA.news || [];
-    mount("news-preview", all.slice(0, 8).map(newsRow).join(""));
+    mount("news-preview", all.slice(0, 5).map(newsRow).join(""));
     mount("news-all", all.map(newsRow).join(""));
   }
 
@@ -183,13 +185,17 @@
     if (loose.length) html += '<div class="layer-group"><div class="cards">' + loose.map(card).join("") + "</div></div>";
     mount("impact-mount", html);
   }
+  function areaFig(tr) {
+    if (!tr.figure) return "";
+    return '<figure class="area-fig"><img src="' + esc(L(tr.figure)) + '" alt="' + esc(L(tr.title)) + '" width="960" height="420"></figure>';
+  }
   function renderResearchList() {
     mount("research-list", (DATA.tracks || []).map(function (tr) {
       var href = "pillar.html?id=" + encodeURIComponent(tr.id);
       return '<article class="area">' + icon(tr) +
         '<div class="area-body">' +
           '<h2><a href="' + href + '">' + esc(L(tr.title)) + "</a></h2>" +
-          '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + topics(tr) +
+          '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + topics(tr) + areaFig(tr) +
           "<p>" + esc(L(tr.body)) + "</p>" +
           '<a class="more" href="' + href + '">' + esc(t("research.readmore")) + "</a>" +
         "</div></article>";
@@ -235,7 +241,7 @@
     el.innerHTML =
       '<p class="crumb"><a href="research.html">' + esc(t("pillar.back")) + "</a></p>" +
       '<header class="pillar-head ' + tr.cls + '"><h1>' + esc(L(tr.title)) + "</h1>" +
-        '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + topics(tr) + "<p>" + esc(L(tr.body)) + "</p>" + venues + "</header>" +
+        '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + topics(tr) + areaFig(tr) + "<p>" + esc(L(tr.body)) + "</p>" + venues + "</header>" +
       "<section><h2>" + esc(t("research.highlights")) + '</h2><ul class="pubs">' + hl + "</ul>" +
       (count ? '<p><a class="more" href="publications.html?pillar=' + encodeURIComponent(tr.id) + '">' + esc(t("pillar.pubs")) + "</a></p>" : "") +
       "</section>";
@@ -247,7 +253,7 @@
     var el = document.getElementById("pubs-mount");
     if (!el) return;
     var filters = [["all", t("pub.all")]]
-      .concat((DATA.tracks || []).map(function (tr) { return [tr.id, L(tr.title)]; }))
+      .concat((DATA.tracks || []).map(function (tr) { return [tr.id, L(tr.tag || tr.title)]; }))
       .concat([["awards", t("pub.awards")]]);
     var chips = filters.map(function (f) {
       var on = pubFilter === f[0];

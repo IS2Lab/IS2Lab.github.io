@@ -21,7 +21,7 @@ Push the change, and GitHub rebuilds and republishes the site automatically.
 | Members, alumni | `content/team.md` |
 | Research areas (Formal Methods for AI, Formal Methods for Safety-Critical Software; each gets its own page), highlight papers, topics | `content/research.md` |
 | Publications list | `content/publications.bib` |
-| "Problems we work on" picture cards, grouped by research area | `content/impact.md` (pictures in `images/impact/`) |
+| Figure for each research area | `figure:` in `content/research.md` (pictures in `images/research/`) |
 | Funders and industry partners | `content/sponsors.md` |
 | Home-page introduction, headings, buttons, page wording | `content/ui.md` |
 | Group photo on the home page | save it as `images/group.jpg` |
@@ -40,7 +40,7 @@ paste them in. The site groups them by year automatically. Add any of these opti
   booktitle = {NDSS},
   year   = {2026},
   venue  = {NDSS 2026},          % short label shown on the site
-  pillar = {ai},                 % critical and/or ai (comma-separated)
+  pillar = {ai},                 % ai and/or critical (comma-separated)
   url    = {https://arxiv.org/abs/2510.09647},
   code   = {https://github.com/...},
   award  = {Best Paper Award},   % shows an award badge; the "Awards" filter uses it

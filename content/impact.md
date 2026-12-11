@@ -1,5 +1,5 @@
 <!-- REAL-WORLD PROBLEMS shown as picture cards on the home page, one row per research area.
-     Each item: layer (an id from content/research.md: critical, ai), image (in images/impact/),
+     Each item: layer (an id from content/research.md: ai, critical), image (in images/impact/),
      title, problem, impact (en:/zh:), and an optional link (an area page, a paper or a project page).
      Cards appear in the order of the areas, then in the order written here.
      Replace an illustration by dropping a photo (e.g. .jpg) in images/impact/ and pointing 'image' at it. -->
@@ -12,16 +12,17 @@ impact:
     en: Formal guarantees for AI, from neural networks to LLMs and agents
     zh: 为 AI 提供形式化保证：从神经网络到大模型与智能体
   problem:
-    en: AI now ranges from neural networks in cars and control loops to LLMs and autonomous agents that act on users'
-      behalf. Each can fail in ways that ordinary testing misses, and finding a defect is not the same as fixing
-      it.
-    zh: AI 已从汽车与控制回路中的神经网络，扩展到代表用户行动的大语言模型与自主智能体。它们都可能以常规测试难以发现的方式出错，而发现缺陷并不等于修复缺陷。
+    en: AI now ranges from neural networks in cars and control loops to LLMs and autonomous agents that act, and
+      write code, on users' behalf. Each can fail in ways that ordinary testing misses, and finding a defect is
+      not the same as fixing it.
+    zh: AI 已从汽车与控制回路中的神经网络，扩展到代表用户行动、甚至编写代码的大语言模型与自主智能体。它们都可能以常规测试难以发现的方式出错，而发现缺陷并不等于修复缺陷。
   impact:
     en: A line of work from systematic testing to provable repair. Robustness and fairness testing (ICSE 2020 Distinguished
       Paper, ICSE 2021) and LLM safety evaluation (S-Eval, ISSTA 2025) find the defects; verification-guided and
-      provable repair fixes them with guarantees (ICSE 2024, CCS 2025).
+      provable repair fixes them with guarantees (ICSE 2024, CCS 2025). Agents4PLC (TSE 2026) verifies the control
+      code that LLM agents write before it is deployed.
     zh: 一条从系统化测试到可证明修复的研究主线：鲁棒性与公平性测试（ICSE 2020 杰出论文、ICSE 2021）与大模型安全评测（S-Eval，ISSTA 2025）负责发现缺陷；以验证为导向的可证明修复则以形式化保证修复缺陷（ICSE
-      2024、CCS 2025）。
+      2024、CCS 2025）。Agents4PLC（TSE 2026）则在部署前验证大模型智能体编写的控制代码。
   link: pillar.html?id=ai
 - layer: critical
   image: images/impact/critical-software.svg

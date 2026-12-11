@@ -4,7 +4,7 @@
 window.IS2_DATA = {
   "faculty": [
     {
-      "photo": "images/people/wangjingyi.jpg",
+      "photo": "images/people/wangjingyi-full.jpg",
       "name": "Jingyi Wang",
       "role": {
         "en": "Assistant Professor (Tenure Track)",
@@ -1004,16 +1004,21 @@ window.IS2_DATA = {
         "zh": "面向人工智能的形式化方法"
       },
       "lede": {
-        "en": "Bringing formal guarantees to AI, from neural networks to LLMs and agents, and from systematic testing to provable repair.",
-        "zh": "为人工智能带来形式化保证：从神经网络到大模型与智能体，从系统化测试到可证明修复。"
+        "en": "Guarding what AI models and agents do and verifying the software they write: from neural networks to LLMs and agents, from systematic testing to provable repair.",
+        "zh": "守护 AI 模型与智能体的行为，验证它们编写的软件：从神经网络到大模型与智能体，从系统化测试到可证明修复。"
+      },
+      "figure": {
+        "en": "images/research/ai-en.svg",
+        "zh": "images/research/ai-zh.svg"
       },
       "body": {
-        "en": "Neural networks, large language models and agents increasingly make the decisions in intelligent systems. We verify their safety properties and repair defects with provable guarantees, test them systematically for robustness, fairness and safety, and study the security threats they face — backdoors hidden by quantization, stolen models and data that should have been forgotten.",
-        "zh": "神经网络、大语言模型与智能体正日益承担智能系统中的决策。我们验证其安全性质并以可证明的保证修复缺陷，系统化地测试其鲁棒性、公平性与安全性，并研究它们面临的安全威胁——经量化隐藏的后门、被窃取的模型，以及本应被遗忘的数据。"
+        "en": "Neural networks, large language models and agents increasingly make decisions, take actions and even write software in intelligent systems. We test them systematically for robustness, fairness and safety; verify their safety properties and repair defects with provable guarantees; detect abnormal and adversarial inputs at run time; verify the code that LLMs and agents generate before it is deployed; and study the security threats they face, such as backdoors hidden by quantization, stolen models and data that should have been forgotten.",
+        "zh": "神经网络、大语言模型与智能体在智能系统中越来越多地做出决策、采取行动，甚至编写软件。我们对其鲁棒性、公平性与安全性进行系统化测试；验证其安全性质，并以可证明的保证修复缺陷；在运行时检测异常与对抗输入；在部署前验证大模型与智能体生成的代码；并研究它们面临的安全威胁，如量化中隐藏的后门、模型窃取以及本应被遗忘的数据。"
       },
       "venues": [
         "NDSS 26",
         "WWW 26",
+        "TSE 26",
         "CCS 25",
         "ISSTA 25",
         "ICSE 25",
@@ -1027,6 +1032,8 @@ window.IS2_DATA = {
           "Verification & provable repair",
           "Robustness & fairness testing",
           "LLM safety evaluation",
+          "Runtime detection & monitoring",
+          "Verifying AI-generated code",
           "Backdoors",
           "Model copyright & unlearning"
         ],
@@ -1034,6 +1041,8 @@ window.IS2_DATA = {
           "验证与可证明修复",
           "鲁棒性与公平性测试",
           "大模型安全评测",
+          "运行时检测与监控",
+          "AI 生成代码的验证",
           "后门",
           "模型版权与遗忘"
         ]
@@ -1067,6 +1076,15 @@ window.IS2_DATA = {
           "link": "https://www.arxiv.org/abs/2405.14191",
           "project": "https://s-eval.github.io/",
           "code": "https://github.com/IS2Lab/S-Eval"
+        },
+        {
+          "v": "TSE 2026",
+          "title": "Agents4PLC: Automating Closed-loop PLC Code Generation and Verification in Industrial Control Systems using LLM-based Agents",
+          "intro": {
+            "en": "LLM-based agents that generate PLC code and close the loop with formal verification, so that generated control code comes with guarantees rather than just plausibility.",
+            "zh": "基于大模型的智能体自动生成 PLC 代码，并以形式化验证构成闭环，使生成的控制代码具备可验证的保证。"
+          },
+          "link": "https://doi.org/10.1109/TSE.2026.3667895"
         },
         {
           "v": "NDSS 2026",
@@ -1127,8 +1145,12 @@ window.IS2_DATA = {
         "zh": "面向安全攸关软件的形式化方法"
       },
       "lede": {
-        "en": "Developing the theories and techniques to prove that safety-critical software — OS kernels and industrial control software — is safe and secure.",
-        "zh": "发展形式化理论与技术，证明安全攸关软件——操作系统内核与工业控制软件——的安全性与可靠性。"
+        "en": "Building the foundations that everything runs on, OS kernels and industrial control software, and the theories and techniques to prove them safe and secure.",
+        "zh": "构建一切软件运行所依赖的基础——操作系统内核与工业控制软件，并发展证明其安全可靠的理论与技术。"
+      },
+      "figure": {
+        "en": "images/research/critical-en.svg",
+        "zh": "images/research/critical-zh.svg"
       },
       "body": {
         "en": "OS kernels and industrial control software sit where a failure becomes a security breach or a physical accident, and their guarantees must hold for the real implementation, not just an idealized model. For kernels, we develop security-preserving refinement, which keeps security properties intact from an abstract specification down to a concurrent implementation, and apply rely-guarantee reasoning to real-time kernels. For industrial control, we give PLC languages formal executable semantics, prove PLC programs and the physical processes they control safe together with hybrid refinement logic, generate control code that is verified in a closed loop (including with LLM agents), and formally synthesize attacks on supervisory control so they can be defended against. Underneath, we advance the methods themselves: refinement theories and program logics for concurrent and hybrid systems, sound and efficient statistical model checking for systems too large or uncertain to check exhaustively, learning and abstraction of probabilistic models, and optimal symbolic execution.",
@@ -1136,10 +1158,10 @@ window.IS2_DATA = {
       },
       "venues": [
         "TIFS 26",
-        "TSE 26",
         "JoS 26",
         "ASE 26",
         "ISSRE 26",
+        "TSE 26",
         "CCS 25",
         "TSE 23",
         "FMICS 23",
@@ -1320,8 +1342,8 @@ window.IS2_DATA = {
       "full": "IEEE Transactions on Software Engineering",
       "year": 2026,
       "pillars": [
-        "critical",
-        "ai"
+        "ai",
+        "critical"
       ],
       "url": "https://doi.org/10.1109/TSE.2026.3667895"
     },
@@ -1426,7 +1448,9 @@ window.IS2_DATA = {
       "venue": "ICSE 2025",
       "full": "ICSE",
       "year": 2025,
-      "pillars": [],
+      "pillars": [
+        "ai"
+      ],
       "url": "https://www.computer.org/csdl/proceedings-article/icse/2025/056900a734/251mHfUjxMk"
     },
     {
@@ -1949,12 +1973,12 @@ window.IS2_DATA = {
         "zh": "为 AI 提供形式化保证：从神经网络到大模型与智能体"
       },
       "problem": {
-        "en": "AI now ranges from neural networks in cars and control loops to LLMs and autonomous agents that act on users' behalf. Each can fail in ways that ordinary testing misses, and finding a defect is not the same as fixing it.",
-        "zh": "AI 已从汽车与控制回路中的神经网络，扩展到代表用户行动的大语言模型与自主智能体。它们都可能以常规测试难以发现的方式出错，而发现缺陷并不等于修复缺陷。"
+        "en": "AI now ranges from neural networks in cars and control loops to LLMs and autonomous agents that act, and write code, on users' behalf. Each can fail in ways that ordinary testing misses, and finding a defect is not the same as fixing it.",
+        "zh": "AI 已从汽车与控制回路中的神经网络，扩展到代表用户行动、甚至编写代码的大语言模型与自主智能体。它们都可能以常规测试难以发现的方式出错，而发现缺陷并不等于修复缺陷。"
       },
       "impact": {
-        "en": "A line of work from systematic testing to provable repair. Robustness and fairness testing (ICSE 2020 Distinguished Paper, ICSE 2021) and LLM safety evaluation (S-Eval, ISSTA 2025) find the defects; verification-guided and provable repair fixes them with guarantees (ICSE 2024, CCS 2025).",
-        "zh": "一条从系统化测试到可证明修复的研究主线：鲁棒性与公平性测试（ICSE 2020 杰出论文、ICSE 2021）与大模型安全评测（S-Eval，ISSTA 2025）负责发现缺陷；以验证为导向的可证明修复则以形式化保证修复缺陷（ICSE 2024、CCS 2025）。"
+        "en": "A line of work from systematic testing to provable repair. Robustness and fairness testing (ICSE 2020 Distinguished Paper, ICSE 2021) and LLM safety evaluation (S-Eval, ISSTA 2025) find the defects; verification-guided and provable repair fixes them with guarantees (ICSE 2024, CCS 2025). Agents4PLC (TSE 2026) verifies the control code that LLM agents write before it is deployed.",
+        "zh": "一条从系统化测试到可证明修复的研究主线：鲁棒性与公平性测试（ICSE 2020 杰出论文、ICSE 2021）与大模型安全评测（S-Eval，ISSTA 2025）负责发现缺陷；以验证为导向的可证明修复则以形式化保证修复缺陷（ICSE 2024、CCS 2025）。Agents4PLC（TSE 2026）则在部署前验证大模型智能体编写的控制代码。"
       },
       "link": "pillar.html?id=ai"
     },

@@ -192,6 +192,7 @@ def build_research():
             "tag": bilingual(need(pillar, "tag", where), where, "tag"),
             "title": bilingual(need(pillar, "title", where), where, "title"),
             "lede": bilingual(pillar.get("lede", ""), where, "lede"),
+            "figure": bilingual(pillar["figure"], where, "figure") if pillar.get("figure") else None,
             "body": bilingual(pillar.get("body", ""), where, "body"),
             "venues": pillar.get("venues") or [],
             "topics": bilingual_list(pillar.get("topics") or [], where, "topics"),
