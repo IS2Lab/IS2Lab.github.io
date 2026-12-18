@@ -144,12 +144,12 @@ window.IS2_DATA = {
         "en": [
           "B.E., Shandong University",
           "M.Sc., Shandong University",
-          "TIFS 26 1st author, ESWA 26 1st author"
+          "ICLR 27 1st author, TIFS 26 1st author, ESWA 26 1st author"
         ],
         "zh": [
           "学士，山东大学",
           "硕士，山东大学",
-          "TIFS 26 第一作者、ESWA 26 第一作者"
+          "ICLR 27 第一作者、TIFS 26 第一作者、ESWA 26 第一作者"
         ]
       }
     },
@@ -539,6 +539,16 @@ window.IS2_DATA = {
     }
   ],
   "news": [
+    {
+      "d": {
+        "en": "Dec 2026",
+        "zh": "2026 年 12 月"
+      },
+      "t": {
+        "en": "One paper accepted by ICLR 2027 (\"SpecRL: Specification-Guided Dense Rewards for VLA Reinforcement Learning\") — congrats to Zhaoming!",
+        "zh": "一篇论文（SpecRL: Specification-Guided Dense Rewards for VLA Reinforcement Learning）被 ICLR 2027 录用，恭喜昭明！"
+      }
+    },
     {
       "d": {
         "en": "Dec 2026",
@@ -1288,6 +1298,17 @@ window.IS2_DATA = {
     }
   ],
   "pubs": [
+    {
+      "key": "iclr2027specrl",
+      "title": "SpecRL: Specification-Guided Dense Rewards for VLA Reinforcement Learning",
+      "authors": "",
+      "venue": "ICLR 2027",
+      "full": "ICLR",
+      "year": 2027,
+      "pillars": [
+        "ai"
+      ]
+    },
     {
       "key": "jos2026hybrid",
       "title": "Hybrid Refinement Logic",

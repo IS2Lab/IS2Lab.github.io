@@ -102,11 +102,11 @@ phd:
     en:
     - B.E., Shandong University
     - M.Sc., Shandong University
-    - TIFS 26 1st author, ESWA 26 1st author
+    - ICLR 27 1st author, TIFS 26 1st author, ESWA 26 1st author
     zh:
     - 学士，山东大学
     - 硕士，山东大学
-    - TIFS 26 第一作者、ESWA 26 第一作者
+    - ICLR 27 第一作者、TIFS 26 第一作者、ESWA 26 第一作者
 - name: Xinyuan An
   role:
     en: PhD Student · 2024 fall
