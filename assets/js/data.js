@@ -364,12 +364,12 @@ window.IS2_DATA = {
     {
       "who": "Jianan Ma",
       "role": {
-        "en": "Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author",
-        "zh": "联合培养博士（杭州电子科技大学）2023-2026 · ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者"
+        "en": "Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · AAAI 27 1st author, ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author",
+        "zh": "联合培养博士（杭州电子科技大学）2023-2026 · AAAI 27 第一作者、ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者"
       },
       "where": {
-        "en": "",
-        "zh": ""
+        "en": "Ant Group",
+        "zh": "蚂蚁集团"
       }
     },
     {
@@ -547,6 +547,16 @@ window.IS2_DATA = {
       "t": {
         "en": "One paper accepted by ICLR 2027 (\"SpecRL: Specification-Guided Dense Rewards for VLA Reinforcement Learning\") — congrats to Zhaoming!",
         "zh": "一篇论文（SpecRL: Specification-Guided Dense Rewards for VLA Reinforcement Learning）被 ICLR 2027 录用，恭喜昭明！"
+      }
+    },
+    {
+      "d": {
+        "en": "Dec 2026",
+        "zh": "2026 年 12 月"
+      },
+      "t": {
+        "en": "One paper accepted by AAAI 2027 (\"Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails\") — congrats to Jianan!",
+        "zh": "一篇论文（Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails）被 AAAI 2027 录用，恭喜佳楠！"
       }
     },
     {
@@ -1304,6 +1314,17 @@ window.IS2_DATA = {
       "authors": "",
       "venue": "ICLR 2027",
       "full": "ICLR",
+      "year": 2027,
+      "pillars": [
+        "ai"
+      ]
+    },
+    {
+      "key": "aaai2027learning",
+      "title": "Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails",
+      "authors": "",
+      "venue": "AAAI 2027",
+      "full": "AAAI",
       "year": 2027,
       "pillars": [
         "ai"

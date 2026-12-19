@@ -195,7 +195,7 @@
       return '<article class="area">' + icon(tr) +
         '<div class="area-body">' +
           '<h2><a href="' + href + '">' + esc(L(tr.title)) + "</a></h2>" +
-          '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + topics(tr) + areaFig(tr) +
+          '<p class="area-lede">' + esc(L(tr.lede)) + "</p>" + areaFig(tr) +
           "<p>" + esc(L(tr.body)) + "</p>" +
           '<a class="more" href="' + href + '">' + esc(t("research.readmore")) + "</a>" +
         "</div></article>";

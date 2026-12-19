@@ -12,6 +12,12 @@ news:
     en: Dec 2026
     zh: 2026 年 12 月
   text:
+    en: 'One paper accepted by AAAI 2027 ("Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails") — congrats to Jianan!'
+    zh: '一篇论文（Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails）被 AAAI 2027 录用，恭喜佳楠！'
+- date:
+    en: Dec 2026
+    zh: 2026 年 12 月
+  text:
     en: 'Prof. Marsha Chechik (University of Toronto) visited our group and gave a distinguished talk: "Safe to Whom? A Software Engineering View on Software Safety".'
     zh: 多伦多大学 Marsha Chechik 教授访问我们课题组，并作题为“Safe to Whom? A Software Engineering View on Software Safety”的特邀报告。
 - date:

@@ -246,8 +246,11 @@ ra:
 alumni:
 - name: Jianan Ma
   role:
-    en: Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author
-    zh: 联合培养博士（杭州电子科技大学）2023-2026 · ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者
+    en: Co-supervised PhD (Hangzhou Dianzi University) 2023-2026 · AAAI 27 1st author, ICSE 24 1st author, CCS 25 1st author, ICSE 25 2nd author
+    zh: 联合培养博士（杭州电子科技大学）2023-2026 · AAAI 27 第一作者、ICSE 24 第一作者、CCS 25 第一作者、ICSE 25 第二作者
+  now:
+    en: Ant Group
+    zh: 蚂蚁集团
 - name: Xiangxiang Chen
   role:
     en: PhD 2021-2026 · TOSEM 24, NDSS 26, WWW 26, etc.
